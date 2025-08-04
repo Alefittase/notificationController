@@ -12,7 +12,7 @@ public class StartupRunner implements CommandLineRunner{
     }
 
     @Override
-    public void run(String.. args){
+    public void run(String... args){
         Notification notification = new Notification("System Notification", "Application started! Sending a test notification.");
         notificationService.sendNotification(notification);
     }

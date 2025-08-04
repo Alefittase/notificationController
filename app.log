@@ -1,124 +1,72 @@
-2025-08-02 11:53:46,702 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/main", parameters={}
-2025-08-02 11:53:46,703 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.myproject.Main#tester()
-2025-08-02 11:53:46,703 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
-2025-08-02 11:53:46,703 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing ["success<EOL>"]
-2025-08-02 11:53:46,704 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
-2025-08-02 11:55:49,362 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 3 mappings in 'requestMappingHandlerMapping'
-2025-08-02 11:55:49,399 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2025-08-02 11:55:49,409 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
-2025-08-02 11:55:49,432 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
-2025-08-02 11:55:50,076 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
-2025-08-02 11:55:50,076 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
-2025-08-02 11:55:50,077 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
-2025-08-02 11:55:50,077 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
-2025-08-02 11:55:50,077 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@c6444c0
-2025-08-02 11:55:50,077 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@79bfc75d
-2025-08-02 11:55:50,077 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2025-08-02 11:55:50,078 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
-2025-08-02 11:55:50,082 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/main", parameters={}
-2025-08-02 11:55:50,090 [http-nio-8080-exec-1] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
-2025-08-02 11:55:50,095 [http-nio-8080-exec-1] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
-2025-08-02 11:55:50,098 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource main.]
-2025-08-02 11:55:50,098 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
-2025-08-02 11:55:50,103 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - "ERROR" dispatch for GET "/api/error", parameters={}
-2025-08-02 11:55:50,104 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
-2025-08-02 11:55:50,120 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2025-08-02 11:55:50,121 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{timestamp=Sat Aug 02 11:55:50 IRST 2025, status=404, error=Not Found, path=/api/main}]
-2025-08-02 11:55:50,143 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Exiting from "ERROR" dispatch, status 404
-2025-08-02 11:56:31,001 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/main", parameters={}
-2025-08-02 11:56:31,001 [http-nio-8080-exec-3] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
-2025-08-02 11:56:31,002 [http-nio-8080-exec-3] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
-2025-08-02 11:56:31,002 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource main.]
-2025-08-02 11:56:31,002 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
-2025-08-02 11:56:31,002 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - "ERROR" dispatch for GET "/api/error", parameters={}
-2025-08-02 11:56:31,002 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
-2025-08-02 11:56:31,002 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2025-08-02 11:56:31,003 [http-nio-8080-exec-3] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{timestamp=Sat Aug 02 11:56:31 IRST 2025, status=404, error=Not Found, path=/api/main}]
-2025-08-02 11:56:31,003 [http-nio-8080-exec-3] DEBUG o.s.web.servlet.DispatcherServlet - Exiting from "ERROR" dispatch, status 404
-2025-08-02 11:56:33,212 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/main", parameters={}
-2025-08-02 11:56:33,212 [http-nio-8080-exec-4] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
-2025-08-02 11:56:33,212 [http-nio-8080-exec-4] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
-2025-08-02 11:56:33,213 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource main.]
-2025-08-02 11:56:33,213 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
-2025-08-02 11:56:33,213 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - "ERROR" dispatch for GET "/api/error", parameters={}
-2025-08-02 11:56:33,213 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
-2025-08-02 11:56:33,214 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2025-08-02 11:56:33,214 [http-nio-8080-exec-4] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{timestamp=Sat Aug 02 11:56:33 IRST 2025, status=404, error=Not Found, path=/api/main}]
-2025-08-02 11:56:33,214 [http-nio-8080-exec-4] DEBUG o.s.web.servlet.DispatcherServlet - Exiting from "ERROR" dispatch, status 404
-2025-08-02 11:57:17,988 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/main/send", parameters={}
-2025-08-02 11:57:17,988 [http-nio-8080-exec-5] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
-2025-08-02 11:57:17,988 [http-nio-8080-exec-5] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
-2025-08-02 11:57:17,988 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource main/send.]
-2025-08-02 11:57:17,989 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
-2025-08-02 11:57:17,989 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - "ERROR" dispatch for GET "/api/error", parameters={}
-2025-08-02 11:57:17,989 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
-2025-08-02 11:57:17,989 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2025-08-02 11:57:17,989 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{timestamp=Sat Aug 02 11:57:17 IRST 2025, status=404, error=Not Found, path=/api/main/send}]
-2025-08-02 11:57:17,990 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Exiting from "ERROR" dispatch, status 404
-2025-08-02 11:57:24,205 [http-nio-8080-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/main/send", parameters={}
-2025-08-02 11:57:24,206 [http-nio-8080-exec-6] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
-2025-08-02 11:57:24,206 [http-nio-8080-exec-6] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
-2025-08-02 11:57:24,206 [http-nio-8080-exec-6] DEBUG o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource main/send.]
-2025-08-02 11:57:24,206 [http-nio-8080-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
-2025-08-02 11:57:24,207 [http-nio-8080-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - "ERROR" dispatch for GET "/api/error", parameters={}
-2025-08-02 11:57:24,207 [http-nio-8080-exec-6] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
-2025-08-02 11:57:24,207 [http-nio-8080-exec-6] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2025-08-02 11:57:24,207 [http-nio-8080-exec-6] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{timestamp=Sat Aug 02 11:57:24 IRST 2025, status=404, error=Not Found, path=/api/main/send}]
-2025-08-02 11:57:24,208 [http-nio-8080-exec-6] DEBUG o.s.web.servlet.DispatcherServlet - Exiting from "ERROR" dispatch, status 404
-2025-08-02 11:57:39,979 [http-nio-8080-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - "ERROR" dispatch for GET "/api/error", parameters={}
-2025-08-02 11:57:39,979 [http-nio-8080-exec-7] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
-2025-08-02 11:57:39,980 [http-nio-8080-exec-7] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2025-08-02 11:57:39,980 [http-nio-8080-exec-7] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{timestamp=Sat Aug 02 11:57:39 IRST 2025, status=404, error=Not Found, path=/main/send}]
-2025-08-02 11:57:39,980 [http-nio-8080-exec-7] DEBUG o.s.web.servlet.DispatcherServlet - Exiting from "ERROR" dispatch, status 404
-2025-08-02 11:58:43,185 [http-nio-8080-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/main/send", parameters={}
-2025-08-02 11:58:43,185 [http-nio-8080-exec-8] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
-2025-08-02 11:58:43,185 [http-nio-8080-exec-8] DEBUG o.s.w.s.r.ResourceHttpRequestHandler - Resource not found
-2025-08-02 11:58:43,186 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource main/send.]
-2025-08-02 11:58:43,186 [http-nio-8080-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Completed 404 NOT_FOUND
-2025-08-02 11:58:43,186 [http-nio-8080-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - "ERROR" dispatch for GET "/api/error", parameters={}
-2025-08-02 11:58:43,186 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
-2025-08-02 11:58:43,187 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json]
-2025-08-02 11:58:43,187 [http-nio-8080-exec-8] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [{timestamp=Sat Aug 02 11:58:43 IRST 2025, status=404, error=Not Found, path=/api/main/send}]
-2025-08-02 11:58:43,187 [http-nio-8080-exec-8] DEBUG o.s.web.servlet.DispatcherServlet - Exiting from "ERROR" dispatch, status 404
-2025-08-02 11:59:27,396 [http-nio-8080-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/notifications/send", parameters={}
-2025-08-02 11:59:27,396 [http-nio-8080-exec-10] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.myproject.NotificationController#sendNotification(Notification)
-2025-08-02 11:59:27,418 [http-nio-8080-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [Notification(title=Service Alert, message=System reboot required, timestamp=Sat Aug 02 11:59:27 IRST (truncated)...]
-2025-08-02 11:59:27,423 [http-nio-8080-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
-2025-08-02 11:59:27,423 [http-nio-8080-exec-10] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing ["Notification sent successfully"]
-2025-08-02 11:59:27,424 [http-nio-8080-exec-10] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
-2025-08-02 11:59:55,963 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 3 mappings in 'requestMappingHandlerMapping'
-2025-08-02 11:59:56,000 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2025-08-02 11:59:56,010 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
-2025-08-02 11:59:56,033 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
-2025-08-02 11:59:57,339 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
-2025-08-02 11:59:57,340 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
-2025-08-02 11:59:57,340 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
-2025-08-02 11:59:57,340 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
-2025-08-02 11:59:57,340 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@f7522ba
-2025-08-02 11:59:57,341 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@363a2af5
-2025-08-02 11:59:57,341 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2025-08-02 11:59:57,341 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
-2025-08-02 11:59:57,345 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/notifications/send", parameters={}
-2025-08-02 11:59:57,355 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.myproject.NotificationController#sendNotification(Notification)
-2025-08-02 11:59:57,398 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [Notification(title=Title!, message=Message!, timestamp=Sat Aug 02 11:59:57 IRST 2025)]
-2025-08-02 11:59:57,406 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
-2025-08-02 11:59:57,406 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing ["Notification sent successfully"]
-2025-08-02 11:59:57,409 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
-2025-08-02 12:01:23,617 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 3 mappings in 'requestMappingHandlerMapping'
-2025-08-02 12:01:23,642 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2025-08-02 12:01:23,648 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
-2025-08-02 12:01:23,663 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
-2025-08-02 12:01:27,178 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
-2025-08-02 12:01:27,178 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
-2025-08-02 12:01:27,178 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
-2025-08-02 12:01:27,178 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
-2025-08-02 12:01:27,179 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@3d2217a9
-2025-08-02 12:01:27,179 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@775430f6
-2025-08-02 12:01:27,179 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
-2025-08-02 12:01:27,179 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
-2025-08-02 12:01:27,184 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/notifications/send", parameters={}
-2025-08-02 12:01:27,193 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.myproject.NotificationController#sendNotification(Notification)
-2025-08-02 12:01:27,235 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [Notification(title=Title!, message=Message!, timestamp=Sat Aug 02 12:01:27 IRST 2025)]
-2025-08-02 12:01:27,243 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
-2025-08-02 12:01:27,244 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Writing ["Notification sent successfully"]
-2025-08-02 12:01:27,247 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-08-03 12:17:59,434 [main] INFO  com.example.myproject.Main - Starting Main using Java 21.0.7 with PID 16964 (/home/ali/Code/HamMasir/springOne/target/classes started by ali in /home/ali/Code/HamMasir/springOne)
+2025-08-03 12:17:59,435 [main] DEBUG com.example.myproject.Main - Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-03 12:17:59,436 [main] INFO  com.example.myproject.Main - No active profile set, falling back to 1 default profile: "default"
+2025-08-03 12:18:00,026 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 3 mappings in 'requestMappingHandlerMapping'
+2025-08-03 12:18:00,051 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-03 12:18:00,056 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-03 12:18:00,075 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-03 12:18:00,123 [main] INFO  com.example.myproject.Main - Started Main in 0.977 seconds (process running for 1.138)
+2025-08-03 12:18:00,126 [main] INFO  c.e.m.SimpleNotificationService - Notification(title=System Notification, message=Application started! Sending a test notification., timestamp=Sun Aug 03 12:18:00 IRST 2025)
+2025-08-03 12:18:00,126 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:18:00 IRST 2025)
+2025-08-03 12:18:10,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:18:10 IRST 2025)
+2025-08-03 12:18:12,702 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-03 12:18:12,702 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-08-03 12:18:12,702 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-08-03 12:18:12,702 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-08-03 12:18:12,703 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@b16e202
+2025-08-03 12:18:12,703 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@2dd2e270
+2025-08-03 12:18:12,703 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-08-03 12:18:12,703 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-03 12:18:12,708 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/notifications/send", parameters={}
+2025-08-03 12:18:12,717 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.myproject.NotificationController#sendNotification(Notification)
+2025-08-03 12:18:12,761 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [Notification(title=Test, message=Hello World, timestamp=Sun Aug 03 12:18:12 IRST 2025)]
+2025-08-03 12:18:12,771 [http-nio-8080-exec-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Test, message=Hello World, timestamp=Sun Aug 03 12:18:12 IRST 2025)
+2025-08-03 12:18:12,776 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-08-03 12:18:12,776 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Notification sent successfully"]
+2025-08-03 12:18:12,779 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-08-03 12:18:20,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:18:20 IRST 2025)
+2025-08-03 12:18:30,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:18:30 IRST 2025)
+2025-08-03 12:18:40,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:18:40 IRST 2025)
+2025-08-03 12:18:50,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:18:50 IRST 2025)
+2025-08-03 12:18:59,284 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/notifications/send", parameters={}
+2025-08-03 12:18:59,284 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.myproject.NotificationController#sendNotification(Notification)
+2025-08-03 12:18:59,284 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [Notification(title=null, message=Not title, timestamp=Sun Aug 03 12:18:59 IRST 2025)]
+2025-08-03 12:18:59,285 [http-nio-8080-exec-2] INFO  c.e.m.SimpleNotificationService - Notification(title=null, message=Not title, timestamp=Sun Aug 03 12:18:59 IRST 2025)
+2025-08-03 12:18:59,285 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-08-03 12:18:59,285 [http-nio-8080-exec-2] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Notification sent successfully"]
+2025-08-03 12:18:59,286 [http-nio-8080-exec-2] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-08-03 12:19:00,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:19:00 IRST 2025)
+2025-08-03 12:19:10,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:19:10 IRST 2025)
+2025-08-03 12:19:20,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:19:20 IRST 2025)
+2025-08-03 12:19:30,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:19:30 IRST 2025)
+2025-08-03 12:19:40,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:19:40 IRST 2025)
+2025-08-03 12:19:50,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:19:50 IRST 2025)
+2025-08-03 12:20:00,122 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:20:00 IRST 2025)
+2025-08-03 12:23:15,963 [main] INFO  com.example.myproject.Main - Starting Main using Java 21.0.7 with PID 23308 (/home/ali/Code/HamMasir/springOne/target/classes started by ali in /home/ali/Code/HamMasir/springOne)
+2025-08-03 12:23:15,964 [main] DEBUG com.example.myproject.Main - Running with Spring Boot v3.5.4, Spring v6.2.9
+2025-08-03 12:23:15,964 [main] INFO  com.example.myproject.Main - No active profile set, falling back to 1 default profile: "default"
+2025-08-03 12:23:16,411 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 3 mappings in 'requestMappingHandlerMapping'
+2025-08-03 12:23:16,438 [main] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-08-03 12:23:16,445 [main] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-08-03 12:23:16,462 [main] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-08-03 12:23:16,492 [main] INFO  com.example.myproject.Main - Started Main in 0.827 seconds (process running for 0.958)
+2025-08-03 12:23:16,493 [main] INFO  c.e.m.SimpleNotificationService - Notification(title=System Notification, message=Application started! Sending a test notification., timestamp=Sun Aug 03 12:23:16 IRST 2025)
+2025-08-03 12:23:16,494 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:23:16 IRST 2025)
+2025-08-03 12:23:18,983 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-03 12:23:18,984 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2025-08-03 12:23:18,984 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2025-08-03 12:23:18,984 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2025-08-03 12:23:18,984 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@10a0fe30
+2025-08-03 12:23:18,985 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@66273da0
+2025-08-03 12:23:18,985 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-08-03 12:23:18,985 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-03 12:23:18,990 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - POST "/api/notifications/send", parameters={}
+2025-08-03 12:23:18,999 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.example.myproject.NotificationController#sendNotification(Notification)
+2025-08-03 12:23:19,043 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [Notification(title=null, message=Not title, timestamp=Sun Aug 03 12:23:19 IRST 2025)]
+2025-08-03 12:23:19,046 [http-nio-8080-exec-1] INFO  c.e.m.SimpleNotificationService - Notification(title=null, message=Not title, timestamp=Sun Aug 03 12:23:19 IRST 2025)
+2025-08-03 12:23:19,051 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json]
+2025-08-03 12:23:19,052 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing ["Notification sent successfully"]
+2025-08-03 12:23:19,055 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 200 OK
+2025-08-03 12:23:26,491 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:23:26 IRST 2025)
+2025-08-03 12:23:36,491 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:23:36 IRST 2025)
+2025-08-03 12:23:46,491 [scheduling-1] INFO  c.e.m.SimpleNotificationService - Notification(title=Scheduled Notification, message=Hello from scheduled task!, timestamp=Sun Aug 03 12:23:46 IRST 2025)
