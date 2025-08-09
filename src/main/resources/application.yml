@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: demo
+  mvc:
+    servlet:
+      path: "/api"
+logging:
+  level:
+    root: WARN
+    org.springframework.web: DEBUG
+    com.example.myproject: TRACE
+  file:
+    name: "app.log"
+    path: "/var/log"
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n"
+    file: "%d{ISO8601} [%thread] %-5level %logger{35} - %msg%n"
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+notification:
+  schedule:
+    interval: 10000
+    message: "Hello from scheduled task!"
