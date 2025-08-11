@@ -19,11 +19,6 @@ spring:
 logging:
   level:
     root: INFO
-    org.springframework: DEBUG
-    org.springframework.jdbc: TRACE
-    org.springframework.transaction: TRACE
-    org.hibernate: DEBUG
-    com.zaxxer.hikari: DEBUG
     com.example.myproject: DEBUG
   file:
     name: "app.log"
