@@ -1,7 +1,6 @@
 package com.example.myproject;
 
 import java.util.List;
-import java.util.UUID;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -24,11 +23,10 @@ public class NotificationController {
     @PostMapping
     public ResponseEntity<String> sendNotification(@RequestBody Notification notification) {
         try {
-            if (notification.getRecipient() != null && notification.getRecipient().getId() != null) {
-                UUID recipientId = notification.getRecipient().getId();
-                Recipient recipient = recipientRepository.findById(recipientId)
+            if (notification.getRecipientId() != null) {
+                Recipient recipient = recipientRepository.findById(notification.getRecipientId())
                     .orElseThrow(() -> new IllegalArgumentException("Recipient not found"));
-                notification.setRecipient(recipient);
+                notification.setRecipientId(recipient.getId());
             }
             notificationService.sendNotification(notification);
             return ResponseEntity.ok("Notification sent successfully");

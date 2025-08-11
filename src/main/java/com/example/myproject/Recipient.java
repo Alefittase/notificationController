@@ -10,9 +10,14 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.RequiredArgsConstructor;
 
-@Data @RequiredArgsConstructor @AllArgsConstructor @Entity 
+@Data 
+@Entity 
+@AllArgsConstructor 
+@RequiredArgsConstructor 
 public class Recipient {
-    @Id @GeneratedValue(strategy = GenerationType.IDENTITY) private UUID id;
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID) 
+    private UUID id;
     private String name;
     private String email;
     private String phoneNumber;
